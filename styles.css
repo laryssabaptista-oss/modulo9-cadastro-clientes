@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #130914, #2a0f22, #4b1735);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.container {
+  width: 100%;
+  max-width: 520px;
+  background: rgba(20, 10, 20, 0.92);
+  border: 1px solid #8f3b65;
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: 0 0 35px rgba(255, 80, 150, 0.18);
+}
+
+h1 {
+  text-align: center;
+  color: #ff8fbd;
+  margin-bottom: 8px;
+}
+
+h1::before {
+  content: "💅 ";
+}
+
+h1::after {
+  content: " ✨";
+}
+
+.container::before {
+  content: "Studio Beauty • Cadastro de Clientes";
+  display: block;
+  text-align: center;
+  color: #f3c1d8;
+  font-size: 14px;
+  margin-bottom: 24px;
+  letter-spacing: 1px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+label {
+  font-weight: bold;
+  color: #ffd6e8;
+  margin-top: 8px;
+}
+
+input {
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #8f3b65;
+  background: #1d101d;
+  color: #fff;
+  outline: none;
+}
+
+input:focus {
+  border-color: #ff77ad;
+  box-shadow: 0 0 0 3px rgba(255, 119, 173, 0.18);
+}
+
+button {
+  margin-top: 14px;
+  padding: 14px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #8a1f4d, #ff4f9a);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.1);
+}
+
+h2 {
+  color: #ffb3d1;
+  margin-bottom: 14px;
+  font-size: 20px;
+}
+
+h2::before {
+  content: "📋 ";
+}
+
+#lista-clientes {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#lista-clientes li {
+  background: #221122;
+  border: 1px solid #6f2b4e;
+  border-radius: 14px;
+  padding: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.cliente-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cliente-info strong::before {
+  content: "👩 ";
+}
+
+.cliente-info span::before {
+  content: "📧 ";
+}
+
+.botao-excluir {
+  background: #4b1028;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.botao-excluir::before {
+  content: "🗑️ ";
+}
